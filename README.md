@@ -10,7 +10,7 @@
 - [見積書.pdf](./見積書.pdf) - A社サーバー更新の見積 +職場NAS type:見積 date:2026-12-10
 ```
 
-取り決めの全体は [RECIPE.md](./RECIPE.md)。タスク管理に使ったものが [daicho](https://github.com/Mokkori-Tom/daicho)、読み書きの道具が [toji](https://github.com/Mokkori-Tom/toji)。
+取り決めの全体は [RECIPE.md](./RECIPE.md)。読み書きの道具は [toji](https://github.com/Mokkori-Tom/toji)。前身は [daicho](https://github.com/Mokkori-Tom/daicho)。
 
 ## ライセンス
 
